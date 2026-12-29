@@ -1,0 +1,5 @@
+# Local preview and Python cache (keep GitHub profile repo spotless)
+preview.html
+__pycache__/
+*.pyc
+.DS_Store
